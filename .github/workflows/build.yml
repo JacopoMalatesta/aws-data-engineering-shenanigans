@@ -16,7 +16,7 @@ jobs:
           persist-credentials: false
       - name: Install uv
         id: install_uv
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
         with:
           python-version: "3.13"
       - name: Install Node
@@ -119,7 +119,7 @@ jobs:
           persist-credentials: false
       - name: Install uv
         id: install_uv
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
         with:
           python-version: "3.13"
       - name: Install Node
@@ -137,7 +137,7 @@ jobs:
           echo "$PWD/node_modules/.bin" >> "$GITHUB_PATH"
       - name: AWS credentials via OIDC
         id: aws_credentials_via_oidc
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd
+        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5
         with:
           role-to-assume: arn:aws:iam::${{ matrix.aws_account_id }}:role/github-actions-deploy
           aws-region: ${{ matrix.region_name }}
